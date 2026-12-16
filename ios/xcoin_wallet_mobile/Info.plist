@@ -28,14 +28,13 @@
 	<true/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
-	  <!-- Do not change NSAllowsArbitraryLoads to true, or you will risk app rejection! -->
 		<key>NSAllowsArbitraryLoads</key>
 		<false/>
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string/>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
@@ -55,7 +54,7 @@
 			</array>
 		</dict>
 	</dict>
-  <key>RCTUseAssetCatalog</key>
+	<key>RCTUseAssetCatalog</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
@@ -76,5 +75,16 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>IBMPlexSans-500.ttf</string>
+		<string>IBMPlexSans-700.ttf</string>
+		<string>BigShouldersDisplay-900.ttf</string>
+		<string>IBMPlexSans-600.ttf</string>
+		<string>BigShouldersDisplay-800.ttf</string>
+		<string>IBMPlexSans-400.ttf</string>
+		<string>IBMPlexMono-600.ttf</string>
+		<string>IBMPlexMono-500.ttf</string>
+	</array>
 </dict>
 </plist>

@@ -1,0 +1,37 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/BigShouldersDisplay-800.ttf",
+      "sha1": "87c83bbbc2fee0f600987779f6dee5112d6cc022"
+    },
+    {
+      "path": "src/assets/fonts/BigShouldersDisplay-900.ttf",
+      "sha1": "db8a2858feaf9969f6a5532255a6dcc4d675094c"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexMono-500.ttf",
+      "sha1": "ea4107fad1824f8e6d26d37d5e4501db96e1c0db"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexMono-600.ttf",
+      "sha1": "64e51fae6ee39be9909f8df8757019aa3772f478"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSans-400.ttf",
+      "sha1": "22b01cdfe035a6fd839d77f1c6e021714fc0964e"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSans-500.ttf",
+      "sha1": "22b01cdfe035a6fd839d77f1c6e021714fc0964e"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSans-600.ttf",
+      "sha1": "22b01cdfe035a6fd839d77f1c6e021714fc0964e"
+    },
+    {
+      "path": "src/assets/fonts/IBMPlexSans-700.ttf",
+      "sha1": "22b01cdfe035a6fd839d77f1c6e021714fc0964e"
+    }
+  ]
+}
